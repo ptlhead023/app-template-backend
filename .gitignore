@@ -1,0 +1,8 @@
+# Cloudflare local state — sadece senin bilgisayarında
+.wrangler/
+
+# Gizli bilgiler — asla GitHub'a gitmesin
+.env
+
+# Node
+node_modules/

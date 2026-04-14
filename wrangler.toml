@@ -1,0 +1,21 @@
+name = "app-template-backend"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "app-template-db"
+database_id = "3cf9bf5e-5751-4eff-9b42-5195a25d124b"
+
+[[r2_buckets]]
+binding = "R2"
+bucket_name = "app-template-bucket"
+
+[triggers]
+crons = [
+  "0 0 * * *",
+  "0 * * * *",
+  "*/30 * * * *",
+  "0 3 * * *"
+]
